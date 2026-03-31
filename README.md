@@ -31,3 +31,5 @@ In conclusion, this project successfully implements a basic speech-to-text syste
 
 
 output of the task:
+
+<img width="919" height="84" alt="Image" src="https://github.com/user-attachments/assets/6405c955-4f82-4fca-abd9-0c5879d63ef6" />
