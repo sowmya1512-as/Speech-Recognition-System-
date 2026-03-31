@@ -26,7 +26,8 @@ This project demonstrates how pre-trained machine learning models can be integra
 
 Although the system is basic, it can be extended in several ways. For example, it can be modified to accept live microphone input instead of pre-recorded audio files. The output can also be saved to a text file for documentation purposes. Additionally, a graphical user interface (GUI) can be developed to make the system more user-friendly. More advanced models such as Wav2Vec can also be integrated for offline speech recognition.
 
-output of the task:
-
 
 In conclusion, this project successfully implements a basic speech-to-text system that converts audio input into text output using pre-trained models. It serves as a foundational step towards understanding speech processing technologies and demonstrates the potential of AI-powered applications in simplifying human-computer interaction.
+
+
+output of the task:
